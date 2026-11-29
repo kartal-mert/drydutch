@@ -1,4 +1,69 @@
+# Dry Dutch Kuru Temizleme - Robots & AI Crawler Policy
+# https://www.drydutch.com
+
 User-agent: *
 Allow: /
+Disallow: /dist/
 
+# Major Search Engines
+User-agent: Googlebot
+Allow: /
+Disallow: /dist/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /dist/
+
+User-agent: Yandex
+Allow: /
+Disallow: /dist/
+
+# AI Search & Assistant Crawlers (GEO / AEO)
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /dist/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /dist/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /dist/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /dist/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /dist/
+
+User-agent: Claude-Web
+Allow: /
+Disallow: /dist/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /dist/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /dist/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /dist/
+
+User-agent: Meta-ExternalAgent
+Allow: /
+Disallow: /dist/
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /dist/
+
+# Sitemaps & AI Knowledge Files
 Sitemap: https://www.drydutch.com/sitemap.xml
+# LLMs.txt: https://www.drydutch.com/llms.txt
+# LLMs-Full.txt: https://www.drydutch.com/llms-full.txt

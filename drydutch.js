@@ -39,13 +39,13 @@ const productsData = {
   ],
 
   lostra: [
-    { id: 'l1', name: 'Blazer Mid 77 Ayakkabı Temizliği', price: 500, img: 'images/umraniye-kuru-temizleme-lostra-nike-blazer.webp' },
+    { id: 'l1', name: 'Blazer Mid 77 Ayakkabı Temizliği', price: 700, img: 'images/umraniye-kuru-temizleme-lostra-nike-blazer.webp' },
     { id: 'l2', name: 'Alexander Mcqueen Ayakkabı Temizliği', price: 1500, img: 'images/umraniye-kuru-temizleme-lostra-alexander-mcqueen.webp' },
-    { id: 'l3', name: 'Skechers Ayakkabı Temizliği', price: 500, img: 'images/umraniye-kuru-temizleme-lostra-skechers.webp' },
-    { id: 'l4', name: 'New Balance Ayakkabı Temizliği', price: 500, img: 'images/umraniye-kuru-temizleme-lostra-new-balance.webp' },
-    { id: 'l5', name: 'Air Force Ayakkabı Temizliği', price: 500, img: 'images/umraniye-kuru-temizleme-lostra-nike-airforce.webp' },
-    { id: 'l6', name: 'Vans Ayakkabı Temizliği', price: 500, img: 'images/umraniye-kuru-temizleme-lostra-vans.webp' },
-    { id: 'l7', name: 'Adidas Spor Ayakkabı Temizliği', price: 500, img: 'images/umraniye-kuru-temizleme-adidas-spor-ayakkabi.webp' }
+    { id: 'l3', name: 'Skechers Ayakkabı Temizliği', price: 700, img: 'images/umraniye-kuru-temizleme-lostra-skechers.webp' },
+    { id: 'l4', name: 'New Balance Ayakkabı Temizliği', price: 700, img: 'images/umraniye-kuru-temizleme-lostra-new-balance.webp' },
+    { id: 'l5', name: 'Air Force Ayakkabı Temizliği', price: 700, img: 'images/umraniye-kuru-temizleme-lostra-nike-airforce.webp' },
+    { id: 'l6', name: 'Vans Ayakkabı Temizliği', price: 700, img: 'images/umraniye-kuru-temizleme-lostra-vans.webp' },
+    { id: 'l7', name: 'Adidas Spor Ayakkabı Temizliği', price: 700, img: 'images/umraniye-kuru-temizleme-adidas-spor-ayakkabi.webp' }
   ],
 
   ev: [
@@ -79,22 +79,22 @@ const productsData = {
   ],
 
   ütü: [
-    { id: 'u1', name: 'Gömlek Ütüleme', price: 70, img: 'images/umraniye-kuru-temizleme-takim-elbise-gomlek.webp' },
-    { id: 'u2', name: 'Pantolon Ütüleme', price: 70, img: 'images/umraniye-kuru-temizleme-pantolon-temizligi.webp' },
-    { id: 'u3', name: 'Ceket Ütüleme', price: 150, img: 'images/umraniye-kuru-temizleme-ceket.webp' },
-    { id: 'u4', name: 'Takım Elbise Ütüleme', price: 250, img: 'images/umraniye-kuru-temizleme-takim-elbise-seti.webp' },
-    { id: 'u5', name: 'T-Shirt Ütüleme', price: 70, img: 'images/umraniye-kuru-temizleme-t-shirt.webp' },
-    { id: 'u12', name: 'Kaban Ütüleme', price: 250, img: 'images/umraniye-kuru-temizleme-kaban-temizligi.webp' },
-    { id: 'u13', name: 'Kazak Ütüleme', price: 100, img: 'images/umraniye-kuru-temizleme-kazak-temizligi.webp' },
-    { id: 'u19', name: 'Sweatshirt Ütüleme', price: 100, img: 'images/umraniye-kuru-temizleme-sweatshirt.webp' },
+    { id: 'u1', name: 'Gömlek Ütüleme', price: 120, img: 'images/umraniye-kuru-temizleme-takim-elbise-gomlek.webp' },
+    { id: 'u2', name: 'Pantolon Ütüleme', price: 120, img: 'images/umraniye-kuru-temizleme-pantolon-temizligi.webp' },
+    { id: 'u3', name: 'Ceket Ütüleme', price: 200, img: 'images/umraniye-kuru-temizleme-ceket.webp' },
+    { id: 'u4', name: 'Takım Elbise Ütüleme', price: 300, img: 'images/umraniye-kuru-temizleme-takim-elbise-seti.webp' },
+    { id: 'u5', name: 'T-Shirt Ütüleme', price: 100, img: 'images/umraniye-kuru-temizleme-t-shirt.webp' },
+    { id: 'u12', name: 'Kaban Ütüleme', price: 300, img: 'images/umraniye-kuru-temizleme-kaban-temizligi.webp' },
+    { id: 'u13', name: 'Kazak Ütüleme', price: 120, img: 'images/umraniye-kuru-temizleme-kazak-temizligi.webp' },
+    { id: 'u19', name: 'Sweatshirt Ütüleme', price: 120, img: 'images/umraniye-kuru-temizleme-sweatshirt.webp' },
   
   ],
 
   perde: [
-    { id: 'p1', name: 'Zebra Perde(m²)', price: 180, img: 'images/umraniye-kuru-temizleme-zebra-perde-yikama.webp' },
-    { id: 'p2', name: 'Tül Perde(m²)', price: 130, img: 'images/umraniye-kuru-temizleme-tul-perde-yikama.webp' },
-    { id: 'p3', name: 'Store Perde(m²)', price: 180, img: 'images/umraniye-kuru-temizleme-stor-perde-yikama.webp' },
-    { id: 'p4', name: 'Perde(m²)', price: 150, img: 'images/umraniye-kuru-temizleme-klasik-perde-yikama.webp' }
+    { id: 'p1', name: 'Zebra Perde(m²)', price: 300, img: 'images/umraniye-kuru-temizleme-zebra-perde-yikama.webp' },
+    { id: 'p2', name: 'Tül Perde(m²)', price: 150, img: 'images/umraniye-kuru-temizleme-tul-perde-yikama.webp' },
+    { id: 'p3', name: 'Store Perde(m²)', price: 220, img: 'images/umraniye-kuru-temizleme-stor-perde-yikama.webp' },
+    { id: 'p4', name: 'Perde(m²)', price: 170, img: 'images/umraniye-kuru-temizleme-klasik-perde-yikama.webp' }
   ]
 };
 
@@ -157,7 +157,7 @@ function renderProducts(filterText = '') {
     return `
       <div class="product-items">
         <div>
-          <img class="product-img" src="${product.img}" alt="Ümraniye ${product.name} kuru temizleme hizmeti">
+          <img class="product-img" src="${product.img}" alt="Ümraniye ${product.name} kuru temizleme hizmeti" loading="lazy" decoding="async">
           <p class="product-title">${product.name}</p>
           <p class="product-price">${product.price} TL</p>
         </div>
