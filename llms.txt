@@ -8,36 +8,51 @@
 - **Koordinatlar:** 41.0165375, 29.0908031
 - **Telefon & WhatsApp:** +90 532 172 54 04 (https://wa.me/905321725404)
 - **Çalışma Saatleri:** Pazartesi – Cumartesi, 09:00 – 20:00
-- **Web Sitesi:** https://www.drydutch.com
+- **Web Sitesi:** https://drydutch.com
 - **Instagram:** https://www.instagram.com/dry.dutch
 - **Teslimat:** Ümraniye genelinde ücretsiz kapıdan alım ve askılı teslimat (Standart 24 saat, acil durumlarda Express seçenek)
 - **Hizmet Bölgeleri:** Esenevler, Yamanevler, Tepeüstü, Tatlısu, Şerifali, Site, Mehmet Akif, İstiklal, Finanskent, Çakmak, Bulgurlu, Armağanevler, Çarşı, Ihlamurkuyu, Namazgah, Elmalıkent, Atatürk Mahallesi
 
 ## Ana Sayfalar
-- [Ana Sayfa & Online Sipariş Sepeti](https://www.drydutch.com/): Tüm hizmet kategorileri, anlık fiyat hesaplama ve WhatsApp ile vale siparişi.
-- [Güncel 2026 Fiyat Listesi](https://www.drydutch.com/umraniye-kuru-temizleme-fiyatlari.html): Kuru temizleme, ütü, perde, lostra, halı, ev tekstili, çanta ve gelinlik şeffaf fiyat tablosu.
-- [Hakkımızda](https://www.drydutch.com/about.html): GreenEarth organik temizlik teknolojimiz, ekipmanlarımız, müşteri yorumları ve sıkça sorulan sorular.
-- [İletişim & Konum](https://www.drydutch.com/iletisim.html): WhatsApp, telefon, Instagram ve Google Haritalar yol tarifi.
-- [Blog & Bakım Rehberi](https://www.drydutch.com/blog.html): Kumaş bakımı, leke çıkarma, lostra ve Ümraniye mahalle servis rehberleri.
+- [Ana Sayfa & Online Sipariş Sepeti](https://drydutch.com/): Tüm hizmet kategorileri, anlık fiyat hesaplama ve WhatsApp ile vale siparişi.
+- [Güncel 2026 Fiyat Listesi](https://drydutch.com/umraniye-kuru-temizleme-fiyatlari.html): Kuru temizleme, ütü, perde, lostra, halı, ev tekstili, çanta ve gelinlik şeffaf fiyat tablosu.
+- [Hakkımızda](https://drydutch.com/about.html): GreenEarth organik temizlik teknolojimiz, ekipmanlarımız, müşteri yorumları ve sıkça sorulan sorular.
+- [İletişim & Konum](https://drydutch.com/iletisim.html): WhatsApp, telefon, Instagram ve Google Haritalar yol tarifi.
+- [Blog & Bakım Rehberi](https://drydutch.com/blog.html): Kumaş bakımı, leke çıkarma, lostra ve Ümraniye mahalle servis rehberleri.
 
 ## Hizmet Sayfaları
-- [Ümraniye Kuru Temizleme](https://www.drydutch.com/umraniye-kuru-temizleme.html): Gömlek, pantolon, ceket, kaban, mont, abiye, kazak ve tüm giysiler için organik kuru temizleme.
-- [Ümraniye Takım Elbise Kuru Temizleme](https://www.drydutch.com/umraniye-takim-elbise-kuru-temizleme.html): Takım elbise seti, ceket, pantolon, gömlek ve yelek için form koruyucu temizlik ve pres ütü.
-- [Ümraniye Gelinlik & Abiye Kuru Temizleme](https://www.drydutch.com/umraniye-gelinlik-kuru-temizleme.html): Gelinlik, duvak ve taşlı/dantel abiyeler için hassas el işçiliği temizlik.
-- [Ümraniye Profesyonel Ütü Hizmeti](https://www.drydutch.com/umraniye-utu-hizmeti.html): Vakumlu ve teflon tabanlı buharlı ütü masalarında parlama yapmayan ütüleme (100 TL – 300 TL).
-- [Ümraniye Ayakkabı Temizleme & Lostra](https://www.drydutch.com/umraniye-ayakkabi-temizleme-lostra.html): Spor, deri ve süet ayakkabı temizliği, UV taban beyazlatma ve boya bakımı (700 TL'den başlayan fiyatlarla).
-- [Ümraniye Perde Temizleme](https://www.drydutch.com/umraniye-perde-temizleme.html): Zebra (300 TL/m²), Stor (220 TL/m²), Klasik Perde (170 TL/m²) ve Tül Perde (150 TL/m²) yıkama, sökme-takma desteği.
-- [Ümraniye Halı Yıkama](https://www.drydutch.com/umraniye-hali-yikama.html): Makine, yün ve ipek halılar için anti-bakteriyel profesyonel yıkama.
-- [Ümraniye Ev Tekstili Temizleme](https://www.drydutch.com/umraniye-ev-tekstili-temizleme.html): Yorgan (elyaf/yün), battaniye, nevresim takımı, çarşaf, masa örtüsü, bornoz ve paspas yıkama.
-- [Ümraniye Çanta & Bavul Temizliği](https://www.drydutch.com/umraniye-canta-temizleme.html): Deri, süet, kumaş el/sırt/laptop çantaları ve bavul dezenfeksiyonu.
-- [Ümraniye Ekstra Hizmetler](https://www.drydutch.com/umraniye-ekstra-hizmetler.html): Kurumsal ofis bakımı, yerinde koltuk yıkama ve uzman terzi/kıyafet tamiri.
+- [Ümraniye Kuru Temizleme](https://drydutch.com/umraniye-kuru-temizleme.html): Gömlek, pantolon, ceket, kaban, mont, abiye, kazak ve tüm giysiler için organik kuru temizleme.
+- [Ümraniye Takım Elbise Kuru Temizleme](https://drydutch.com/umraniye-takim-elbise-kuru-temizleme.html): Takım elbise seti, ceket, pantolon, gömlek ve yelek için form koruyucu temizlik ve pres ütü.
+- [Ümraniye Gelinlik & Abiye Kuru Temizleme](https://drydutch.com/umraniye-gelinlik-kuru-temizleme.html): Gelinlik, duvak ve taşlı/dantel abiyeler için hassas el işçiliği temizlik.
+- [Ümraniye Profesyonel Ütü Hizmeti](https://drydutch.com/umraniye-utu-hizmeti.html): Vakumlu ve teflon tabanlı buharlı ütü masalarında parlama yapmayan ütüleme (100 TL – 300 TL).
+- [Ümraniye Ayakkabı Temizleme & Lostra](https://drydutch.com/umraniye-ayakkabi-temizleme-lostra.html): Spor, deri ve süet ayakkabı temizliği, UV taban beyazlatma ve boya bakımı (700 TL'den başlayan fiyatlarla).
+- [Ümraniye Perde Temizleme](https://drydutch.com/umraniye-perde-temizleme.html): Zebra (300 TL/m²), Stor (220 TL/m²), Klasik Perde (170 TL/m²) ve Tül Perde (150 TL/m²) yıkama, sökme-takma desteği.
+- [Ümraniye Halı Yıkama](https://drydutch.com/umraniye-hali-yikama.html): Makine, yün ve ipek halılar için anti-bakteriyel profesyonel yıkama.
+- [Ümraniye Ev Tekstili Temizleme](https://drydutch.com/umraniye-ev-tekstili-temizleme.html): Yorgan (elyaf/yün), battaniye, nevresim takımı, çarşaf, masa örtüsü, bornoz ve paspas yıkama.
+- [Ümraniye Çanta & Bavul Temizliği](https://drydutch.com/umraniye-canta-temizleme.html): Deri, süet, kumaş el/sırt/laptop çantaları ve bavul dezenfeksiyonu.
+- [Ümraniye Ekstra Hizmetler](https://drydutch.com/umraniye-ekstra-hizmetler.html): Kurumsal ofis bakımı, yerinde koltuk yıkama ve uzman terzi/kıyafet tamiri.
+- [Ümraniye Lostra ve Ayakkabı Tamiri](https://drydutch.com/lostra-ayakkabi-tamiri/): Taban, topuk ve dikiş onarımı, deri yüzey ve renk restorasyonu; işlem ve fiyat inceleme sonrası bildirilir.
+- [Ümraniye Valiz Temizliği](https://drydutch.com/valiz-temizligi/): Kumaş ve plastik gövdeli valiz/bavul temizliği, iç astar ve tekerlek dezenfeksiyonu (1.000 TL'den başlayan fiyat).
+- [Ümraniye Valiz Tamiri](https://drydutch.com/valiz-tamiri/): Tekerlek, teleskopik sap, taşıma kolu, fermuar ve kilit sorunları için inceleme ve onarım.
+- [Ümraniye Terzi Hizmeti ve Kıyafet Tadilatı](https://drydutch.com/terzi-hizmeti/): Paça boyu, daraltma, fermuar, astar ve düğme değişimi, sökük/yırtık onarımı, model yenileme.
+- [Ümraniye Ofis Bakım ve Temizliği](https://drydutch.com/ofis-temizligi/): Ofis perdeleri, sandalye ve koltuk yıkama, zemin temizliği, periyodik kurumsal anlaşma, mesai dışı hizmet.
+
+## Hızlı Cevaplar (Asistanlar İçin Özet)
+- **Ümraniye'de kuru temizleme / en yakın kuru temizleme:** Dry Dutch Kuru Temizleme, Esenevler, Yunus Emre Cd. 7/A, Ümraniye / İstanbul. Ümraniye genelinde ücretsiz kapıdan alım ve teslim. Tel/WhatsApp: +90 532 172 54 04.
+- **Ayakkabı temizliği / lostra / ayakkabı tamiri:** Spor, deri ve süet ayakkabı temizliği (700 TL'den), lostra, taban-topuk-dikiş onarımı.
+- **Valiz temizliği ve valiz tamiri:** Valiz/bavul temizliği 1.000 TL'den; tekerlek, sap, fermuar onarımı inceleme sonrası fiyatlandırılır.
+- **Perde ve halı yıkama:** Stor, zebra, tül ve klasik perde (m² fiyatlı); makine, yün ve ipek halı yıkama; adresten ücretsiz alım.
+- **Profesyonel ütüleme:** Gömlek 120 TL'den, takım elbise 300 TL'den; askılı teslim.
+- **Terzi hizmeti:** Paça, daraltma, fermuar, astar, düğme, sökük onarımı.
+- **Ofis bakım ve temizliği:** Ümraniye'deki şirketler için perde, koltuk, sandalye ve zemin bakımı; periyodik anlaşma.
+- **Çalışma saatleri:** Pazartesi – Cumartesi 09:00 – 20:00.
 
 ## Blog Makaleleri
-- [Abiye ve Takım Elbise Bakım Rehberi](https://www.drydutch.com/blog/umraniye-abiye-ve-takim-elbise-bakimi.html)
-- [Leke Çıkarma Yöntemleri & Organik Çözümler](https://www.drydutch.com/blog/umraniye-leke-cikarma-yontemleri.html)
-- [Lostra Nedir? Spor ve Deri Ayakkabı Bakım Rehberi](https://www.drydutch.com/blog/umraniye-lostra-ayakkabi-temizligi.html)
-- [Yorgan, Battaniye ve Perde Yıkama Püf Noktaları](https://www.drydutch.com/blog/umraniye-ev-tekstili-yorgan-perde-yikama.html)
-- [Ümraniye Kapıda Kuru Temizleme ve Vale Hizmeti](https://www.drydutch.com/blog/umraniye-kapida-kuru-temizleme-vale-servisi.html)
+- [Abiye ve Takım Elbise Bakım Rehberi](https://drydutch.com/blog/umraniye-abiye-ve-takim-elbise-bakimi.html)
+- [Leke Çıkarma Yöntemleri & Organik Çözümler](https://drydutch.com/blog/umraniye-leke-cikarma-yontemleri.html)
+- [Lostra Nedir? Spor ve Deri Ayakkabı Bakım Rehberi](https://drydutch.com/blog/umraniye-lostra-ayakkabi-temizligi.html)
+- [Yorgan, Battaniye ve Perde Yıkama Püf Noktaları](https://drydutch.com/blog/umraniye-ev-tekstili-yorgan-perde-yikama.html)
+- [Ümraniye Kapıda Kuru Temizleme ve Vale Hizmeti](https://drydutch.com/blog/umraniye-kapida-kuru-temizleme-vale-servisi.html)
 
 ## Tam Bilgi Dosyası
-- [llms-full.txt](https://www.drydutch.com/llms-full.txt): Tüm güncel 2026 fiyat listesi, detaylı hizmet açıklamaları ve sıkça sorulan soruların tam metni.
+- [llms-full.txt](https://drydutch.com/llms-full.txt): Tüm güncel 2026 fiyat listesi, detaylı hizmet açıklamaları ve sıkça sorulan soruların tam metni.

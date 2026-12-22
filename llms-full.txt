@@ -1,7 +1,7 @@
 # Dry Dutch Kuru Temizleme — Tam Bilgi ve Güncel Fiyat Rehberi (2026)
 
 > Bu dosya, yapay zeka arama motorları ve dijital asistanlar için Dry Dutch Kuru Temizleme (Ümraniye / İstanbul) işletmesinin resmi, güncel ve doğrulanmış bilgilerini içerir.
-> Son Güncelleme: 2026-11-29 | Resmi Site: https://www.drydutch.com
+> Son Güncelleme: 2026-11-29 | Resmi Site: https://drydutch.com
 
 ---
 
@@ -27,7 +27,7 @@ Esenevler, Yamanevler, Tepeüstü, Tatlısu, Şerifali, Site, Mehmet Akif, İsti
 
 > Not: Fiyatlar kumaş cinsine (ipek, yün, kaz tüyü, deri vb.), leke durumuna ve gereken özel el işçiliğine göre değişiklik gösterebilir.
 
-### Kuru Temizleme (https://www.drydutch.com/umraniye-kuru-temizleme.html)
+### Kuru Temizleme (https://drydutch.com/umraniye-kuru-temizleme.html)
 - Gömlek: 300 TL
 - Pantolon: 300 TL
 - Ceket: 400 TL
@@ -49,20 +49,20 @@ Esenevler, Yamanevler, Tepeüstü, Tatlısu, Şerifali, Site, Mehmet Akif, İsti
 - Şişme Yelek: 500 TL
 - Kaz Tüyü Mont: 800 TL
 
-### Takım Elbise Temizliği (https://www.drydutch.com/umraniye-takim-elbise-kuru-temizleme.html)
+### Takım Elbise Temizliği (https://drydutch.com/umraniye-takim-elbise-kuru-temizleme.html)
 - Takım Elbise Seti (3'lü): 700 TL
 - Takım Elbise Pantolon: 300 TL
 - Takım Elbise Ceket: 400 TL
 - Takım Elbise Gömlek: 300 TL
 - Takım Elbise Yelek: 300 TL
 
-### Gelinlik Temizliği (https://www.drydutch.com/umraniye-gelinlik-kuru-temizleme.html)
+### Gelinlik Temizliği (https://drydutch.com/umraniye-gelinlik-kuru-temizleme.html)
 - Gelinlik Seti: Özel Fiyat Alınız (WhatsApp'tan fotoğraf ile anında net teklif)
 - Gelinlik Duvak: 1000 TL
 - Gelinlik Etek: 1000 TL
 - Gelinlik Üst: 1000 TL
 
-### Profesyonel Ütü Hizmeti (https://www.drydutch.com/umraniye-utu-hizmeti.html)
+### Profesyonel Ütü Hizmeti (https://drydutch.com/umraniye-utu-hizmeti.html)
 - Gömlek Ütüleme: 120 TL
 - Pantolon Ütüleme: 120 TL
 - Ceket Ütüleme: 200 TL
@@ -72,7 +72,7 @@ Esenevler, Yamanevler, Tepeüstü, Tatlısu, Şerifali, Site, Mehmet Akif, İsti
 - Kazak Ütüleme: 120 TL
 - Sweatshirt Ütüleme: 120 TL
 
-### Lostra & Ayakkabı Temizliği (https://www.drydutch.com/umraniye-ayakkabi-temizleme-lostra.html)
+### Lostra & Ayakkabı Temizliği (https://drydutch.com/umraniye-ayakkabi-temizleme-lostra.html)
 - Blazer Mid 77 Ayakkabı Temizliği: 700 TL
 - Alexander Mcqueen Ayakkabı Temizliği: 1500 TL
 - Skechers Ayakkabı Temizliği: 700 TL
@@ -81,13 +81,13 @@ Esenevler, Yamanevler, Tepeüstü, Tatlısu, Şerifali, Site, Mehmet Akif, İsti
 - Vans Ayakkabı Temizliği: 700 TL
 - Adidas Spor Ayakkabı Temizliği: 700 TL
 
-### Perde Temizliği (https://www.drydutch.com/umraniye-perde-temizleme.html)
+### Perde Temizliği (https://drydutch.com/umraniye-perde-temizleme.html)
 - Zebra Perde (m²): 300 TL
 - Tül Perde (m²): 150 TL
 - Stor Perde (m²): 220 TL
 - Perde (m²): 170 TL
 
-### Ev Tekstili Yıkama (https://www.drydutch.com/umraniye-ev-tekstili-temizleme.html)
+### Ev Tekstili Yıkama (https://drydutch.com/umraniye-ev-tekstili-temizleme.html)
 - Battaniye (Tek Kişilik): 500 TL
 - Battaniye (Çift Kişilik): 600 TL
 - Havlu: 100 TL
@@ -101,12 +101,12 @@ Esenevler, Yamanevler, Tepeüstü, Tatlısu, Şerifali, Site, Mehmet Akif, İsti
 - Bornoz: 300 TL
 - Paspas: 120 TL
 
-### Halı Yıkama (https://www.drydutch.com/umraniye-hali-yikama.html)
+### Halı Yıkama (https://drydutch.com/umraniye-hali-yikama.html)
 - Makine Halısı (m²): 200 TL
 - Yün Halı (m²): 350 TL
 - İpek Halı (m²): 400 TL
 
-### Çanta & Bavul Temizliği (https://www.drydutch.com/umraniye-canta-temizleme.html)
+### Çanta & Bavul Temizliği (https://drydutch.com/umraniye-canta-temizleme.html)
 - Bel Çantası: 400 TL
 - Klasik Çanta: 500 TL
 - El Çantası: 500 TL
@@ -114,10 +114,17 @@ Esenevler, Yamanevler, Tepeüstü, Tatlısu, Şerifali, Site, Mehmet Akif, İsti
 - Sırt Çantası: 500 TL
 - Bavul: 1000 TL
 
-### Ekstra Hizmetler (https://www.drydutch.com/umraniye-ekstra-hizmetler.html)
+### Ekstra Hizmetler (https://drydutch.com/umraniye-ekstra-hizmetler.html)
 - **Kurumsal Ofis Bakımı:** Periyodik ofis tekstili, perde, sandalye ve çalışma alanı temizliği (mesai dışı esnek saatler).
 - **Yerinde Koltuk Yıkama:** Ev ve ofislerde koltuk, kanepe ve yataklar için anti-alerjenik solüsyonlarla yerinde derin temizlik.
 - **Terzi ve Kıyafet Tamiri:** Paça boyu, daraltma, fermuar/astar/düğme değişimi, sökük ve yırtık onarımı.
+
+### Ayrıntılı Hizmet Sayfaları
+- **Lostra ve Ayakkabı Tamiri (https://drydutch.com/lostra-ayakkabi-tamiri/):** Taban ve topuk onarımı, dikiş/sökük onarımı, deri yüzey ve renk restorasyonu. İşlem ve fiyat ayakkabı incelendikten sonra bildirilir; WhatsApp'tan fotoğrafla ön bilgi alınabilir.
+- **Valiz Temizliği (https://drydutch.com/valiz-temizligi/):** Kumaş ve plastik gövdeli valiz/bavul; dış gövde, iç astar ve bölmeler, tekerlek ve saplar, fermuar bölgesi temizliği ve koku giderme. Başlangıç fiyatı 1.000 TL.
+- **Valiz Tamiri (https://drydutch.com/valiz-tamiri/):** Tekerlek, teleskopik sap, taşıma kolu, fermuar, kilit ve kumaş yırtığı sorunları. Onarım marka/model ve parça uygunluğuna bağlıdır; fiyat inceleme sonrası bildirilir.
+- **Terzi Hizmeti ve Kıyafet Tadilatı (https://drydutch.com/terzi-hizmeti/):** Paça boyu, daraltma, fermuar/astar/düğme değişimi, sökük-yırtık onarımı, model yenileme. Kuru temizleme ile tek siparişte yapılabilir.
+- **Ofis Bakım ve Temizliği (https://drydutch.com/ofis-temizligi/):** Ofis perdeleri, sandalye ve koltuk yıkama (yerinde), zemin temizliği, çalışan kıyafetleri için ofisten toplu alım; periyodik kurumsal anlaşma ve mesai dışı hizmet. Fiyat teklif ile belirlenir.
 
 ---
 
@@ -142,4 +149,4 @@ C: Evet. Uzman ekibimiz perdelerinizi mekanizmalarına zarar vermeden söker, ya
 C: Evet. Özel kimyasal maskeleme ve ultraviyole (UV) beyazlatma sistemleriyle taban sararmaları giderilir, süet ayakkabılara su ve leke itici koruma uygulanır.
 
 **S: Nasıl sipariş verebilirim?**
-C: https://www.drydutch.com ana sayfasından ürünleri sepete ekleyip tek tıkla WhatsApp'a gönderebilir veya doğrudan +90 532 172 54 04 üzerinden telefon/WhatsApp ile vale çağırabilirsiniz.
+C: https://drydutch.com ana sayfasından ürünleri sepete ekleyip tek tıkla WhatsApp'a gönderebilir veya doğrudan +90 532 172 54 04 üzerinden telefon/WhatsApp ile vale çağırabilirsiniz.
